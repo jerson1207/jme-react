@@ -61,11 +61,12 @@ const team = [
 ];
 
 const milestones = [
-  { year: "2008", title: "Founded", description: "Started as a small two-bay garage" },
-  { year: "2012", title: "Expansion", description: "Moved to our current 10-bay facility" },
-  { year: "2016", title: "Recognition", description: "Named Best Auto Shop in the region" },
-  { year: "2020", title: "Innovation", description: "Launched digital service tracking" },
-  { year: "2024", title: "Growth", description: "Serving 10,000+ customers annually" }
+  { year: "2026", title: "Future Vision", description: "Continue serving Bacolod with excellence" },
+  { year: "2023", title: "20 Years", description: "Two decades of trusted service" },
+  { year: "2018", title: "Team Growth", description: "Expanded staff and services" },
+  { year: "2010", title: "Recognition", description: "Community trusted our service" },
+  { year: "2006", title: "Expansion", description: "Added more service bays" },
+  { year: "2003", title: "Founded", description: "Local auto service in Bacolod" }
 ];
 
 export default function About() {
@@ -247,7 +248,7 @@ export default function About() {
       </section>
 
       {/* Team Section */}
-      <section className="py-24 bg-slate-50">
+      {/* <section className="py-24 bg-slate-50">
         <div className="max-w-7xl mx-auto px-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -272,7 +273,63 @@ export default function About() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
+
+   {/* Mission & Vision Styled Like Values Section */}
+<section className="py-24 bg-slate-50">
+  <div className="max-w-7xl mx-auto px-6">
+    {/* Header */}
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6 }}
+      viewport={{ once: true }}
+      className="text-center mb-16"
+    >
+      <span className="text-blue-600 font-semibold text-sm tracking-wider uppercase">
+        Our  Mission & Vision
+      </span>
+      <h2 className="text-4xl font-bold text-slate-900 mt-4 mb-6">
+        Driving Excellence, Building Trust
+      </h2>
+      <p className="text-xl text-slate-500 max-w-2xl mx-auto">
+        We are committed to putting our customers first while striving to become the most trusted and preferred automotive service provider in the Philippines.
+      </p>
+    </motion.div>
+
+    {/* Cards Grid */}
+    <div className="grid md:grid-cols-2 gap-8">
+      {/* Mission Card */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5, delay: 0 }}
+        viewport={{ once: true }}
+        className="bg-white rounded-2xl p-8 shadow-sm"
+      >
+        <h3 className="text-xl font-semibold text-slate-900 mb-3">Our Mission</h3>
+        <p className="text-slate-500 leading-relaxed">
+          We put our customers first by delivering honest, reliable, and high-quality automotive air-conditioning and motor services. Through skilled expertise, modern equipment, and integrity in every job, we build lasting relationships founded on trust, care, and satisfaction.
+        </p>
+      </motion.div>
+
+      {/* Vision Card */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5, delay: 0.1 }}
+        viewport={{ once: true }}
+        className="bg-white rounded-2xl p-8 shadow-sm"
+      >
+        <h3 className="text-xl font-semibold text-slate-900 mb-3">Our Vision</h3>
+        <p className="text-slate-500 leading-relaxed">
+          JME Car Aircon and Motor Services envisions becoming the preferred service provider in the Philippines by continuously acquiring the latest high-caliber resources and equipment. We uphold our responsibility to the community and to God Almighty while providing services that exceed expectations.
+        </p>
+      </motion.div>
+    </div>
+  </div>
+</section>
+          
 
       {/* CTA Section */}
       <section className="py-24 bg-slate-900">

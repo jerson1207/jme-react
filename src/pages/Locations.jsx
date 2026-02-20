@@ -17,19 +17,19 @@ L.Icon.Default.mergeOptions({
 
 const locations = [
   {
-    name: "Main Location",
-    address: "123 Auto Lane, Service City, SC 12345",
+    name: "Iloilo Location",
+    address: "Dungon A Jaro Iloilo City Near Dungon A gym",
     phone: "1-800-AUTO-FIX",
     hours: "Mon-Fri: 8AM-8PM, Sat-Sun: 9AM-6PM",
-    coordinates: [40.7128, -74.0060],
+    coordinates: [10.729821821041183, 122.54383059362338],
     description: "Our flagship 10-bay facility with full diagnostic capabilities"
   },
   {
-    name: "Downtown Branch",
-    address: "456 Motor Drive, Service City, SC 12346",
+    name: "Bacolod Branch",
+    address: "Dona Ceferina III Lacson St. Mandalagan, Bacolod City",
     phone: "1-800-AUTO-GO",
     hours: "Mon-Fri: 7AM-7PM, Sat: 8AM-5PM",
-    coordinates: [40.7580, -73.9855],
+    coordinates: [10.697242831514515, 122.96142617729319],
     description: "Convenient downtown location for quick services and oil changes"
   }
 ];

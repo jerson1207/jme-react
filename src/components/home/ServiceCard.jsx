@@ -1,6 +1,8 @@
 import React from 'react';
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
+import { createPageUrl } from "@/utils";
 
 export default function ServiceCard({ icon: Icon, title, description, price, index }) {
   return (
@@ -27,9 +29,9 @@ export default function ServiceCard({ icon: Icon, title, description, price, ind
           <span className="text-2xl font-bold text-slate-900">{price}</span>
         </div>
         
-        <button className="mt-6 flex items-center gap-2 text-blue-600 font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <Link to={createPageUrl('Services')} className="mt-6 flex items-center gap-2 text-blue-600 font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
           Learn more <ArrowRight className="w-4 h-4" />
-        </button>
+        </Link>
       </div>
     </motion.div>
   );

@@ -63,15 +63,15 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-blue-400 flex-shrink-0 mt-0.5" />
                 <div className="text-slate-400">
-                  <div className="font-medium text-white text-sm mb-1">Main Location</div>
-                  <div>123 Auto Lane, Service City, SC 12345</div>
+                  <div className="font-medium text-white text-sm mb-1">Bacolod Location</div>
+                  <div>Dona Ceferina III Lacson St. Mandalagan, Bacolod City</div>
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-blue-400 flex-shrink-0 mt-0.5" />
                 <div className="text-slate-400">
-                  <div className="font-medium text-white text-sm mb-1">Downtown Branch</div>
-                  <div>456 Motor Drive, Service City, SC 12346</div>
+                  <div className="font-medium text-white text-sm mb-1">Iloilo Location</div>
+                  <div>Dungon A Jaro Iloilo City Near Dungon A gym</div>
                 </div>
               </li>
               <li className="flex items-center gap-3">

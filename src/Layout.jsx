@@ -19,9 +19,10 @@ export default function Layout({ children, currentPageName }) {
 
   const navLinks = [
     { label: 'Home', page: 'Home' },
+    { label: 'Services', page: 'Services' },
     { label: 'About', page: 'About' },
     { label: 'Locations', page: 'Locations' },
-    { label: 'Contact', page: 'Home' },
+    { label: 'Contact', page: 'Contact' },
   ];
 
   return (
